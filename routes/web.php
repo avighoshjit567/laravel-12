@@ -11,7 +11,7 @@ Route::get('/', function () {
 })->name('home');
 
 Route::get('test', function(){
-    return "This is a test function";
+    return "Hello World!";
 });
 
 Route::get('dashboard', function () {
